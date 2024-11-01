@@ -10,4 +10,6 @@ TODO
 - Fonctionnalités
   - [Panneau d'administration](./feat/admin-panel)
   - [Gestion des Recettes](./gestion-des-recettes)
-- [Spécification techniques détaillées](./std)
+- Spécification techniques détaillées
+  - [CRUD](./CRUD)
+
