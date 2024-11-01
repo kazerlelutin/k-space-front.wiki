@@ -1,3 +1,3 @@
 feat
 
-[test](/quoi)
+[test](./quoi)
