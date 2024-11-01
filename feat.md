@@ -1,3 +1,3 @@
 ## Table des Matières
 
-[Panneau d'administration](./Panneau-d'Administration)
+- [Panneau d'administration](./Panneau-d'Administration)
