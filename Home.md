@@ -8,6 +8,6 @@ TODO
 
 - [Getting Started](./Getting-Started.md)
 - [Features](./features.md)
-  - [Panneau d'administration](./features/panneau-d-administration.md)
+  - [Panneau d'administration](./features/Panneau-d'Administration.md)
   - [Gestion des Recettes](./features/gestion-des-recettes.md)
 - [Spécification techniques détaillées](./std.md)
