@@ -1,5 +1,5 @@
 
-1. Consultation de Recette (Version MVP)
+## 1. Consultation de Recette
 Titre : En tant qu'utilisateur, je veux consulter une recette afin de connaître les ingrédients et les étapes de préparation.
 
 Critères d'acceptation :
