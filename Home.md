@@ -8,7 +8,7 @@ TODO
 
 - [Getting Started](./Getting-Started)
 - Fonctionnalités
-  - [Panneau d'administration](./feat/admin-panel)
+  - [Panneau d'administration](./admin-panel)
   - [Gestion des Recettes](./gestion-des-recettes)
 - Spécification techniques détaillées
   - [CRUD](./CRUD)
