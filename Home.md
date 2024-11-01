@@ -1,4 +1,4 @@
-# Bienvenue sur le Wiki du Projet K-SPACE-FROM
+# K-SPACE FRONT
 
 ## Introduction
 
