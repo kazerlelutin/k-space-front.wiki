@@ -1,3 +1,3 @@
-# [Spécification techniques détaillées](./Spécification techniques détaillées.md)
+# Spécification techniques détaillées
 
 - [CRUD](./crud.md)
