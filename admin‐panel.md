@@ -1,4 +1,4 @@
-# 📝 Description de l'Epic :
+# Panneau d'Administration
 L'objectif de cette epic est de permettre aux administrateurs de gérer les différentes fonctionnalités de l'application via un panneau d'administration centralisé. Ce panneau inclura la possibilité d'activer ou de désactiver certaines fonctionnalités à l'aide de feature flags. Cela offrira un contrôle total sur les fonctionnalités disponibles pour les utilisateurs, permettant de tester, déployer progressivement, ou désactiver des fonctionnalités sans avoir à redéployer tout le code de l'application.
 
 ## 📖 User Stories : Panneau d'Administration
