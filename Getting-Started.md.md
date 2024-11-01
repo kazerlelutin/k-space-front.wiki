@@ -2,7 +2,7 @@
 
 ## Prérequis
 
-- **Node.js** v14 ou supérieur
+- **Node.js** v20 ou supérieur
 - **npm** ou **yarn**
 - **Preact** v10 ou supérieur
 - **TypeScript** v4 ou supérieur
