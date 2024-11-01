@@ -1,3 +1,3 @@
 ## Table des Matières
 
-[test](./feat-admin-panel)
+[Panneau d'administration](./Panneau-d'Administration)
