@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prérequis
 
 - **Node.js** v20 ou supérieur
