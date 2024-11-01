@@ -2,7 +2,7 @@ L'objectif de cette epic est de permettre aux administrateurs de gérer les diff
 
 ## 📖 User Stories : Panneau d'Administration
 
-### 1. Activation/Désactivation des Fonctionnalités
+### Activation/Désactivation des Fonctionnalités
 
 🏷️ Titre : En tant qu' administrateur, je veux pouvoir activer ou désactiver certaines fonctionnalités afin de contrôler leur disponibilité pour les utilisateurs.
 
@@ -14,7 +14,7 @@ Les fonctionnalités gérées incluent, par exemple, le filtrage des recettes ou
 
 Les modifications apportées aux feature flags sont appliquées instantanément sans nécessiter de redéploiement.
 
-### 2. Interface Intuitive pour les Feature Flags
+### Interface Intuitive pour les Feature Flags
 
 🏷️ Titre : En tant qu' administrateur, je veux une interface intuitive pour gérer les feature flags afin de faciliter la gestion des fonctionnalités disponibles.
 
@@ -24,7 +24,7 @@ Le panneau d'administration offre une interface claire et conviviale pour active
 
 Chaque feature flag est accompagné d'une description de la fonctionnalité qu'il contrôle et de son impact potentiel.
 
-### 3. Historique des Modifications
+### Historique des Modifications
 
 🏷️ Titre : En tant qu'administrateur, je veux pouvoir consulter l'historique des modifications des feature flags afin de suivre les activations et désactivations passées.
 
