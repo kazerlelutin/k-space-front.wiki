@@ -2,7 +2,7 @@
 
 ## Introduction
 
-[Nom de l'Application] est une plateforme éducative conçue pour [objectif principal]. Elle permet aux utilisateurs de [fonctionnalités principales].
+TODO
 
 ## Table des Matières
 
