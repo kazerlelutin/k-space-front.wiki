@@ -7,6 +7,6 @@ TODO
 ## Table des Matières
 
 - [Getting Started](./Getting-Started.md)
-- [User Stories](./User-Stories.md)
-  - [Gestion des Recettes](./User-Stories/Gestion-des-recettes.md)
+- [Features](./features.md)
+  - [Gestion des Recettes](./features/gestion-des-recettes.md)
 - [Spécification techniques détaillées](./std.md)
