@@ -1,3 +1,3 @@
 feat
 
-[test](./admin-panel)
+[test](./feat-admin-panel)
