@@ -5,19 +5,19 @@ L'objectif de cette epic est de permettre aux administrateurs de gérer les diff
 
 ### 1. Activation/Désactivation des Fonctionnalités
 
-🏷️ Titre : En tant qu'🛠️ administrateur, je veux pouvoir activer ou désactiver certaines fonctionnalités afin de contrôler leur disponibilité pour les utilisateurs.
+🏷️ Titre : En tant qu' administrateur, je veux pouvoir activer ou désactiver certaines fonctionnalités afin de contrôler leur disponibilité pour les utilisateurs.
 
 ✅ Critères d'acceptation :
 
 Un panneau d'administration permet de gérer l'activation et la désactivation des fonctionnalités via des feature flags.
 
-Les fonctionnalités gérées incluent, par exemple, le 🔍 filtrage des recettes ou l'édition avancée.
+Les fonctionnalités gérées incluent, par exemple, le filtrage des recettes ou l'édition avancée.
 
 Les modifications apportées aux feature flags sont appliquées instantanément sans nécessiter de redéploiement.
 
 ### 2. Interface Intuitive pour les Feature Flags
 
-🏷️ Titre : En tant qu'🛠️ administrateur, je veux une interface intuitive pour gérer les feature flags afin de faciliter la gestion des fonctionnalités disponibles.
+🏷️ Titre : En tant qu' administrateur, je veux une interface intuitive pour gérer les feature flags afin de faciliter la gestion des fonctionnalités disponibles.
 
 ✅ Critères d'acceptation :
 
@@ -27,7 +27,7 @@ Chaque feature flag est accompagné d'une description de la fonctionnalité qu'i
 
 ### 3. Historique des Modifications
 
-🏷️ Titre : En tant qu'🛠️ administrateur, je veux pouvoir consulter l'historique des modifications des feature flags afin de suivre les activations et désactivations passées.
+🏷️ Titre : En tant qu'administrateur, je veux pouvoir consulter l'historique des modifications des feature flags afin de suivre les activations et désactivations passées.
 
 ✅ Critères d'acceptation :
 
