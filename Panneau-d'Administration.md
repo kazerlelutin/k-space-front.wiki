@@ -1,6 +1,6 @@
 L'objectif de cette epic est de permettre aux administrateurs de gérer les différentes fonctionnalités de l'application via un panneau d'administration centralisé. Ce panneau inclura la possibilité d'activer ou de désactiver certaines fonctionnalités à l'aide de feature flags. Cela offrira un contrôle total sur les fonctionnalités disponibles pour les utilisateurs, permettant de tester, déployer progressivement, ou désactiver des fonctionnalités sans avoir à redéployer tout le code de l'application.
 
-### Accéder au Panneau via un Token
+## Accéder au Panneau via un Token
 
 🏷️ Titre : En tant qu'administrateur, je veux pouvoir accéder au panneau d'administration en entrant un token afin de sécuriser l'accès.
 
