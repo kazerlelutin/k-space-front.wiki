@@ -1,7 +1,6 @@
 **🍰 Epic : Gestion des Recettes de Cuisine 🍽️**
 
-**📝 Description de l'Epic :**
-L'objectif de cette epic est de permettre aux utilisateurs de consulter des recettes de cuisine et aux 🛠️ administrateurs de les créer, modifier et supprimer. Les utilisateurs doivent être capables de voir la 📜 liste des recettes disponibles, consulter les 📝 détails d'une recette, et, dans le futur, filtrer et rechercher des recettes selon divers critères. Cette fonctionnalité est essentielle pour que les utilisateurs puissent apprendre à cuisiner et, potentiellement, apprendre du vocabulaire culinaire en 🇰🇷 coréen.
+Permettre aux utilisateurs de consulter des recettes de cuisine et aux administrateurs de les créer, modifier et supprimer. Les utilisateurs doivent être capables de voir la liste des recettes disponibles, consulter les détails d'une recette, et, dans le futur, filtrer et rechercher des recettes selon divers critères. Cette fonctionnalité est essentielle pour que les utilisateurs puissent apprendre à cuisiner et, potentiellement, apprendre du vocabulaire culinaire en 🇰🇷 coréen.
 
 ### 📖 User Stories : Gestion des Recettes de Cuisine
 
